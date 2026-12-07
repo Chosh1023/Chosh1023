@@ -76,7 +76,7 @@
 - **사용 기술**: Temi 로봇, Next.js 기반 웹 제어 시스템
 - **결과**: [결과 추가 예정]
 
----
+
 ### Exploring Next
 ---
 #### DofBot 분리수거 Pick & Place — Physical AI실습 `진행 예정`
