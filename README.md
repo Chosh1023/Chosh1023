@@ -14,7 +14,7 @@
 
 | 프로젝트 | 구분 | 핵심 키워드 | 저장소 |
 |---|---|---|---|
-| 자율 발렛 주차 (AVP) `진행 중` | 연구실 | CARLA · BEV · Hybrid A\* · Flow Matching | [KimKangCho](https://github.com/Chosh1023/KimKangCho) |
+| 자율 발렛 주차 (AVP) | 연구실 | CARLA · BEV · Hybrid A\* · Flow Matching | [KimKangCho](https://github.com/Chosh1023/KimKangCho) |
 | 라즈베리파이 자율주행차 | 매치업 심화과정 · 4인 팀장 | Raspberry Pi 5 · YOLOv8n INT8 · 상태 머신 | [Embedded_BoardRiders](https://github.com/dlwldn4824/Embedded_BoardRiders) |
 | 융봇: 손 제스처로 조종하는 협동로봇 게임 | 협동로봇실습 · 5인 (제스처 인식 담당) | MediaPipe · 두산 협동로봇 · DRL · TCP 소켓 | [YoongBot_Project](https://github.com/Chosh1023/YoongBot_Project) |
 | Temi 식당 자리 안내 로봇 | 팀 프로젝트 · 전체 기획 | Temi · 푸드테크 · 서비스 기획 | [TemiRobot](https://github.com/jangwonjun/TemiRobot) |
